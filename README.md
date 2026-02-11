@@ -11,7 +11,7 @@
 
 ## Prerequisites
 
-- Go 1.25.0 or above
+- Go 1.26.0 or above
 
 ## Installation
 
